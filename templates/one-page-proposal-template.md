@@ -59,7 +59,7 @@ By the end of this project, [Client] will have:
 
 ## 7. Next steps
 
-1. Choose an option and reply to confirm, or book a [15-minute review call]([link]).
+1. Choose an option and reply to confirm, or book a [15-minute review call](<insert-calendar-or-booking-link>).
 2. We send the agreement and first invoice.
 3. Kickoff on [date].
 
