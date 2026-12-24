@@ -76,6 +76,6 @@ Contributions from anywhere in the world are welcome: better wording, translatio
 
 <sub>
 
-**Want the full toolkit?** These templates cover the essentials. The paid [B2B Consultant & Agency Client-Closing Pack](https://rusticridge.gumroad.com/l/b2b-client-closing-pack/LAUNCH25?utm_source=github&utm_medium=readme&utm_campaign=agency-client-closing-kit) from [Rustic Ridge](https://rusticridge.gumroad.com?utm_source=github&utm_medium=readme&utm_campaign=agency-client-closing-kit) adds a pricing & pipeline workbook (day-rate, retainer and value-based pricing calculator, follow-up tracker, win/loss dashboard) and 20 ready-to-adapt scripts. Use code `LAUNCH25` for 25% off.
+**Want the full toolkit?** These templates cover the essentials. The paid [B2B Consultant & Agency Client-Closing Pack](https://rusticridge.gumroad.com/l/b2b-client-closing-pack/LAUNCH25?utm_source=github&utm_medium=readme&utm_campaign=agency-client-closing-kit) from [Rustic Ridge](https://rusticridge.gumroad.com?utm_source=github&utm_medium=readme&utm_campaign=agency-client-closing-kit) adds a pricing & pipeline workbook (day-rate, retainer and value-based pricing calculator, follow-up tracker, win/loss dashboard) and 20 ready-to-adapt scripts. Use code `LAUNCH25` for 25% off. Want all 10 toolkits? Get the [$149 All-Access Bundle](https://rusticridge.gumroad.com/l/all-access-bundle?utm_source=github&utm_medium=readme&utm_campaign=agency-client-closing-kit).
 
 </sub>
